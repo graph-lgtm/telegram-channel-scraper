@@ -1,0 +1,11 @@
+{
+  "channels": [
+    "durov",
+    "https://t.me/telegram"
+  ],
+  "maxPostsPerChannel": 100,
+  "lastNDays": 30,
+  "includeChannelInfo": true,
+  "includeMedia": true,
+  "maxResults": 200
+}
